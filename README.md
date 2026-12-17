@@ -1,63 +1,38 @@
-# 🚀 Murathan Aydin
+# Murathan Aydin
 
-Développeur full-stack (Next.js / NestJS / PostgreSQL)
+Développeur full-stack à Lyon : web, API et apps macOS.
 
-Actuellement en formation à la Web@cadémie by Epitech (2024–2026) et en alternance, je travaille sur des projets concrets autour des APIs, de la data et des applications web.
+- 💼 Alternant développeur full-stack chez **OID Consultants**
+- 🚀 Freelance avec **MA.DEV** : sites et applications sur mesure, [ma-dev.fr](https://ma-dev.fr)
+- 🎓 Epitech - Bachelor 3 (2026–2027)
 
-Disponible pour missions freelance (développement web, API, automatisation)
+**Stack :** TypeScript · Next.js · React · NestJS · PostgreSQL · PHP · Swift · Docker
 
----
+## 🧩 Mes applications
 
-## Stack technique
-- Frontend : Next.js, React, TypeScript
-- Backend : NestJS, Fastify
-- Base de données : PostgreSQL (Prisma)
-- DevOps : Docker, VPS, Nginx
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Murathan-Aydin/Correcto/main/Correcto/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Murathan-Aydin/Correcto">Correcto</a></b><br>
+      <sub>macOS · Swift · Apple Intelligence</sub>
+      <br clear="left"><br>
+      Corrige, reformule et traduit n'importe quel texte sur Mac, d'un double ⌘C. 100 % local, sans quota.
+      <br><br>
+      <a href="https://github.com/Murathan-Aydin/Correcto/releases/latest/download/Correcto.dmg">⬇️ Télécharger</a> · <a href="https://ma-dev.fr/apps/correcto">En savoir plus</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://ma-dev.fr/images/apps/claude-bar-icon.webp" width="56" align="left" alt="">
+      <b><a href="https://github.com/Murathan-Aydin/Claude-Bar">Claude Bar</a></b><br>
+      <sub>macOS · Windows · Swift</sub>
+      <br clear="left"><br>
+      Affiche sa consommation Claude (session et semaine) en permanence dans la barre des menus.
+      <br><br>
+      <a href="https://github.com/Murathan-Aydin/Claude-Bar/releases/latest">⬇️ Télécharger</a> · <a href="https://ma-dev.fr/apps/claude-bar">En savoir plus</a>
+    </td>
+  </tr>
+</table>
 
----
+## 📫 Me contacter
 
-## Projet principal
-
-### AutoTrack (en cours de développement)
-Plateforme full-stack dédiée à la gestion de véhicules et de garages :
-
-- gestion de véhicules et historique
-- suivi de maintenance
-- système de réservation
-- forum / communauté
-- gestion de documents (OCR)
-
-👉 Architecture complète avec Next.js, NestJS, Prisma & PostgreSQL
-
----
-
-## Expérience
-
-- Développeur full-stack en alternance  
-- Développement d’APIs et automatisation (CRON, SFTP)  
-- Collecte et traitement de données (IoT)  
-- Déploiement et gestion de serveurs (Linux / VPS)
-
----
-
-## 📂 Projets
-
-⚠️ Certains projets sont privés (clients / entreprise)
-
-- Refonte de sites web (Next.js, SEO)
-- Développement de plateformes métiers
-- APIs et outils d’analyse de données
-
----
-
-## Me contacter
-
-- 🌐 Portfolio : https://ma-dev.fr  
-- Malt : https://www.malt.fr/profile/murathanaydin  
-- LinkedIn : https://linkedin.com/in/murathan-aydin  
-
----
-
-## Objectif
-
-Construire des applications web robustes et évolutives, avec une approche orientée architecture et cas réels.
+[Portfolio](https://ma-dev.fr) · [Malt](https://www.malt.fr/profile/murathanaydin) · [LinkedIn](https://linkedin.com/in/murathan-aydin)
