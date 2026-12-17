@@ -4,6 +4,7 @@ Développeur full-stack à Lyon : web, API et apps macOS.
 
 - 💼 Alternant développeur full-stack chez **OID Consultants**
 - 🚀 Freelance avec **MA.DEV** : sites et applications sur mesure, [ma-dev.fr](https://ma-dev.fr)
+- 🌐 Sites vitrines et plateformes réalisés pour des clients, à voir sur mon portfolio
 - 🎓 Epitech - Bachelor 3 (2026–2027)
 
 **Stack :** TypeScript · Next.js · React · NestJS · PostgreSQL · PHP · Swift · Docker
